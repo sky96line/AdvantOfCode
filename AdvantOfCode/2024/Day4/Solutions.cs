@@ -12,7 +12,7 @@ namespace AdvantOfCode._2024.Day4
     {
         public void First()
         {
-            var list_inputs = File.ReadAllLines(@".\input.txt");
+            var list_inputs = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             var row = list_inputs.Length;
@@ -131,7 +131,7 @@ namespace AdvantOfCode._2024.Day4
         {
             var s = AppDomain.CurrentDomain.BaseDirectory;
 
-            var list_inputs = File.ReadAllLines(@".\input.txt");
+            var list_inputs = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             var row = list_inputs.Length;

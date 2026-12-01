@@ -56,7 +56,7 @@ namespace AdvantOfCode._2024.Day9
         {
             List<int> output = new();
 
-            var text_inputs = File.ReadAllText(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day9\input.txt");
+            var text_inputs = File.ReadAllText(PuzzleInput.Path());
 
             var freeSpaceFalg = false;
             var id = 0;

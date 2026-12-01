@@ -93,7 +93,7 @@ namespace AdvantOfCode._2024.Day16
         {
             List<(int i, int j)> visited = new();
 
-            var input = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day16\input.txt");
+            var input = File.ReadAllLines(PuzzleInput.Path());
 
             var row = input.Length;
             var col = input[0].Count();

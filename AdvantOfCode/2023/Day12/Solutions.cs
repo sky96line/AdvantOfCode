@@ -114,7 +114,7 @@ namespace AdvantOfCode._2023.Day12
 
         public void First()
         {
-            var inputs = File.ReadAllLines(@".\input12_test.txt").ToList();
+            var inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt")).ToList();
 
             
 
@@ -171,7 +171,7 @@ namespace AdvantOfCode._2023.Day12
 
         public void Secound()
         {
-            var inputs = File.ReadAllLines(@".\input10_test.txt").ToList();            
+            var inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt")).ToList();            
         }
     }
 

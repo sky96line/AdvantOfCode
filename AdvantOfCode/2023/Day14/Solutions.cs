@@ -72,7 +72,7 @@ namespace AdvantOfCode._2023.Day14
 
         public void First()
         {
-            var inputs = File.ReadAllLines(@".\input14.txt").ToList();
+            var inputs = File.ReadAllLines(PuzzleInput.Path()).ToList();
 
             char[,] chars = new char[inputs.Count, inputs[0].Length];
 
@@ -244,7 +244,7 @@ namespace AdvantOfCode._2023.Day14
 
         public void Secound()
         {
-            var inputs = File.ReadAllLines(@".\input14_test.txt").ToList();            
+            var inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt")).ToList();            
         }
     }
 

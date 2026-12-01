@@ -69,7 +69,7 @@
         public void First()
         {
             var result = 0;
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day4\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             GenerateInput(inputs);
 
@@ -97,7 +97,7 @@
         public void Secound()
         {
             var result = 0;
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day4\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             GenerateInput(inputs);
 

@@ -11,7 +11,7 @@ namespace AdvantOfCode._2024.Day18
        
         public void First()
         {
-            var inputs = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day18\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             List<(int i, int j)> memory = new();
 

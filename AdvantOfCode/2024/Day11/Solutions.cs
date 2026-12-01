@@ -23,7 +23,7 @@ namespace AdvantOfCode._2024.Day11
 
         public void First()
         {
-            var txt_inputs = File.ReadAllText(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day11\input.txt");
+            var txt_inputs = File.ReadAllText(PuzzleInput.Path());
             var output = 0;
 
 

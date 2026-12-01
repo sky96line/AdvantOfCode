@@ -36,8 +36,8 @@ namespace AdvantOfCode._2023.Day9
 
         public void First()
         {
-            //var inputs = File.ReadAllLines(@".\input9_test.txt").ToList();
-            var inputs = File.ReadAllLines(@".\input9.txt").ToList();
+            //var inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt")).ToList();
+            var inputs = File.ReadAllLines(PuzzleInput.Path()).ToList();
 
 
             var total = 0;
@@ -77,8 +77,8 @@ namespace AdvantOfCode._2023.Day9
 
         public void Secound()
         {
-            //var inputs = File.ReadAllLines(@".\input9_test.txt").ToList();
-            var inputs = File.ReadAllLines(@".\input9.txt").ToList();
+            //var inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt")).ToList();
+            var inputs = File.ReadAllLines(PuzzleInput.Path()).ToList();
 
 
             var total = 0;

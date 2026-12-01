@@ -39,7 +39,7 @@ namespace AdvantOfCode._2023.Day21
 
         public Solutions()
         {
-            var inputs = File.ReadAllLines(@".\input21_test.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt"));
 
             maps = new char[inputs.Length, inputs[0].Length];
 

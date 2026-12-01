@@ -24,7 +24,7 @@ namespace AdvantOfCode._2023.Day8
 
         public Solutions()
         {
-            inputs = File.ReadAllLines(@".\input8.txt").ToList();
+            inputs = File.ReadAllLines(PuzzleInput.Path()).ToList();
 
             direction = inputs.First();
 

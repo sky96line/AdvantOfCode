@@ -5,7 +5,7 @@
         public void First()
         {
             var result = 0;
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day3\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             foreach (var input in inputs)
             {
@@ -64,7 +64,7 @@
         public void Secound()
         {
             long result = 0;
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day3\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             foreach (var input in inputs)
             {

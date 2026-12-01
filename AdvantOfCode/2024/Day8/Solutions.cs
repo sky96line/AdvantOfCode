@@ -25,7 +25,7 @@
         public void First()
         {
             List<Antena> antenas= new List<Antena>();
-            var text_inputs = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day8\input.txt");
+            var text_inputs = File.ReadAllLines(PuzzleInput.Path());
             long output = 0;
 
             var row = text_inputs.Length;
@@ -135,7 +135,7 @@
 
         public void Secound()
         {
-            var txt_inputs = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day7\input.txt");
+            var txt_inputs = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             Console.WriteLine(output);

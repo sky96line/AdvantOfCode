@@ -1,7 +1,4 @@
-﻿// See https://aka.ms/new-console-template for more information
+﻿// Usage: dotnet run -- [year] [day] [part] [--example]
+// With no arguments the latest day of the latest year runs. See README.md.
 
-using AdvantOfCode._2025.Day5;
-
-Solutions day = new Solutions();
-//day.First();
-day.Secound();
+return AdvantOfCode.Core.Runner.Run(args);

@@ -32,7 +32,7 @@
         public void First()
         {
             var result = 0;
-            var txt = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day5\\input.txt");
+            var txt = File.ReadAllLines(PuzzleInput.Path());
 
             GenerateInput(txt);
 
@@ -85,7 +85,7 @@
         public void Secound()
         {
             long result = 0;
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day5\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             GenerateInput(inputs);
 

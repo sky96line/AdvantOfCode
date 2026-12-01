@@ -10,7 +10,7 @@ namespace AdvantOfCode._2024.Day1
     {
         public void First()
         {
-            var inputs = File.ReadAllLines(@".\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             List<int> left = new List<int>();
@@ -38,7 +38,7 @@ namespace AdvantOfCode._2024.Day1
 
         public void Secound()
         {
-            var inputs = File.ReadAllLines(@".\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             List<int> left = new List<int>();

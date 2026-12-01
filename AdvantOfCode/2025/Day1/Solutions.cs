@@ -4,7 +4,7 @@
     {
         public void First()
         {
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day1\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
             var dial = 50;
             var output = 0;
             foreach (var input in inputs)
@@ -28,7 +28,7 @@
 
         public void Secound()
         {
-            var inputs = File.ReadAllLines(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day1\\input.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
             var dial = 50;
             var output = 0;
             var p_dial = 50;

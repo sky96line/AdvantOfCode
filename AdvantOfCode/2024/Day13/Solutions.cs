@@ -30,7 +30,7 @@ namespace AdvantOfCode._2024.Day13
     {
         public void First()
         {
-            var read = File.ReadAllText(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day13\input.txt");
+            var read = File.ReadAllText(PuzzleInput.Path());
 
             var input_texts = read.Split("\r\n\r\n");
             decimal output = 0;

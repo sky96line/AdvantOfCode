@@ -76,7 +76,7 @@ namespace AdvantOfCode._2023.Day20
         List<string> inputs;
         public Solutions()
         {
-            inputs = File.ReadAllLines(@".\input20_test.txt").ToList();
+            inputs = File.ReadAllLines(PuzzleInput.Path("input_test.txt")).ToList();
         }
 
         int SendPulse(string modual)

@@ -361,3 +361,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Advent of Code: puzzle inputs are personal and should not be published.
+# (Inputs already committed for 2023-2025 stay tracked; new ones are ignored.)
+input.txt
+
+# Generated images from 2024 Day 14
+AdvantOfCode/2024/Day14/images/*.png

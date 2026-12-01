@@ -26,7 +26,7 @@ namespace AdvantOfCode._2024.Day17
 
         public void First()
         {
-            var txt = File.ReadAllText(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day17\input.txt");
+            var txt = File.ReadAllText(PuzzleInput.Path());
 
             
             var regA = Convert.ToInt32(txt.Split("\r\n\r\n").First().Split("\r\n")[0].Split(": ").Last());

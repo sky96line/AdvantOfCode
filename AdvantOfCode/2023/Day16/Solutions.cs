@@ -119,7 +119,7 @@ namespace AdvantOfCode._2023.Day16
         List<string> inputs;
         public Solutions()
         {
-            inputs = File.ReadAllLines(@".\input16.txt").ToList();
+            inputs = File.ReadAllLines(PuzzleInput.Path()).ToList();
             map = new char[inputs.Count, inputs[0].Length];
         }
         public void First()

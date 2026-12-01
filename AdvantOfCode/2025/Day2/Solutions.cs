@@ -4,7 +4,7 @@
     {
         public void First()
         {
-            var inputs = File.ReadAllText(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day2\\input.txt");
+            var inputs = File.ReadAllText(PuzzleInput.Path());
 
             var datas = inputs.Split(",");
             var invalid = new List<long>();
@@ -65,7 +65,7 @@
 
         public void Secound()
         {
-            var inputs = File.ReadAllText(@"C:\\Users\\akash.buch\\source\\repos\\AdvantOfCode2023\\AdvantOfCode\\2025\\Day2\\input.txt");
+            var inputs = File.ReadAllText(PuzzleInput.Path());
 
             var datas = inputs.Split(",");
             var invalid = new List<long>();

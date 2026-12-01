@@ -14,7 +14,7 @@ namespace AdvantOfCode._2023.Day4
 
         public void First()
         {
-            var inputs = File.ReadAllLines(@".\input4.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
             var total = 0;
 
             foreach (var input in inputs)
@@ -52,7 +52,7 @@ namespace AdvantOfCode._2023.Day4
 
         public void Secound()
         {
-            var inputs = File.ReadAllLines(@".\input4.txt");
+            var inputs = File.ReadAllLines(PuzzleInput.Path());
 
             foreach (var input in inputs)
             {

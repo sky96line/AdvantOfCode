@@ -20,7 +20,7 @@ namespace AdvantOfCode._2024.Day5
 
         public void First()
         {
-            var txt = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day5\input.txt");
+            var txt = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             List<Condition> conditions = new List<Condition>();
@@ -66,7 +66,7 @@ namespace AdvantOfCode._2024.Day5
 
         public void Secound()
         {
-            var txt = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day5\input.txt");
+            var txt = File.ReadAllLines(PuzzleInput.Path());
             var output = 0;
 
             List<Condition> conditions = new List<Condition>();

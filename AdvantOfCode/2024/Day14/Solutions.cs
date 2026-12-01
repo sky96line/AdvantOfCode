@@ -67,7 +67,7 @@ namespace AdvantOfCode._2024.Day14
 
         public void First()
         {
-            var read = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day14\input.txt");
+            var read = File.ReadAllLines(PuzzleInput.Path());
 
             List<Node> inputs = new List<Node>();
             foreach (var r in read)
@@ -136,7 +136,7 @@ namespace AdvantOfCode._2024.Day14
                     //Console.WriteLine("");
                 }
 
-                File.AppendAllTextAsync($@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day14\images\text.txt", builder.ToString());
+                File.AppendAllTextAsync(PuzzleInput.Path("images/text.txt"), builder.ToString());
             }
 
             
@@ -174,7 +174,7 @@ namespace AdvantOfCode._2024.Day14
             textBrush.Dispose();
             drawing.Dispose();
 
-            img.Save($@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day14\images\{i}.png");
+            img.Save(PuzzleInput.Path($"images/{i}.png"));
         }
     }
 }

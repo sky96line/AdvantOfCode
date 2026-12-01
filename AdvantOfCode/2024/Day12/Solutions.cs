@@ -87,7 +87,7 @@ namespace AdvantOfCode._2024.Day12
        
         public void First()
         {
-            var text_inputs = File.ReadAllLines(@"C:\Users\akash.buch\source\repos\AdvantOfCode2023\AdvantOfCode\2024\Day12\input.txt");
+            var text_inputs = File.ReadAllLines(PuzzleInput.Path());
 
             var row = text_inputs.Length;
             var col = text_inputs[0].Count();
